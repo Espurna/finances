@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Testing & caches
+.pytest_cache/
+
+# Local private financial data
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+

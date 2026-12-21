@@ -1,0 +1,1 @@
+"""Household Finances Desktop Application."""
